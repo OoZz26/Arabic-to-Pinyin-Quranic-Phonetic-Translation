@@ -41,6 +41,3 @@ python scripts/calculate_global_similarity.py data/al-fatiha_professional.mp3 ou
 - **WavLM Embeddings**: Phonetic similarity is measured using deep neural embeddings rather than acoustic waveforms.
 - **Zhiyu Voice**: The system is optimized for the 'Zhiyu' (Amazon Polly) voice for natural recitation.
 
-## 5. Scientific Report
-For a deep dive into the technical implementation and results, please see:
-[scientific_report.md](file:///C:/Users/ZC/.gemini/antigravity/brain/97a45f4f-f545-43a2-8b6d-7a3853d5a1cf/scientific_report.md)
